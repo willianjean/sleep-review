@@ -1,0 +1,9 @@
+# Material de trabalho: briefings, relatórios, referência do fornecedor e versões antigas.
+# Fica só no computador. O repositório do GitHub Pages é público.
+/_interno/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier

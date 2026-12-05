@@ -1,0 +1,7 @@
+# Quebra de linha LF no repositório (o projeto é editado no Windows e no WSL)
+* text=auto eol=lf
+
+*.jpg  binary
+*.jpeg binary
+*.png  binary
+*.webp binary
